@@ -1,0 +1,23 @@
+SEMANTIC DOCUMENT SEARCH ENGINE - lexical baseline
+Index metadata: {'embedding_model': 'lexical-counter-v1', 'embedding_provider': 'local-demo', 'note': 'Lexical baseline only; not a trained semantic encoder.'}
+Loaded 8 fictional workshop records.\n
+Query: "Python data cleaning" (relevant)
+DISPLAY | score=0.516 | W01 | Python for Data Analysis\n
+Query: "prevent online scams and password attacks" (relevant)
+DISPLAY | score=0.204 | W06 | Cybersecurity Essentials\n
+Query: "make app screen prototypes" (relevant)
+DISPLAY | score=0.209 | W05 | UI Design with Figma\n
+Query: "medieval pottery on Mars" (unrelated)
+HIDE | score=0.000 | W01 | Python for Data Analysis\n
+Paraphrase check
+Query: "How can I stop internet fraud?"
+Lexical top result: W01 (Python for Data Analysis), score=0.000
+Expected semantic match: W06 (Cybersecurity Essentials)
+Lexical matching may miss related meanings when words differ, e.g. fraud vs phishing.\n
+2D vectors relative to query A=(1,0)
+A=(1, 0): cosine=1.000, Euclidean distance=0.000
+B=(1, 1): cosine=0.707, Euclidean distance=1.000
+C=(0, 1): cosine=0.000, Euclidean distance=1.414
+\nCosine requested calculations:
+(1,0) vs (1, 1): 0.7071
+(1,0) vs (0, 1): 0.0000

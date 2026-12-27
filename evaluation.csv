@@ -1,0 +1,5 @@
+test_id,query,expected_record_id,actual_top_record_id,actual_top_title,actual_top_score,query_type,actual_display_decision,result_note
+T01,Python data cleaning,W01,W01,Python for Data Analysis,0.5164,Relevant,DISPLAY,Expected record retrieved
+T02,prevent online scams and password attacks,W06,W06,Cybersecurity Essentials,0.2041,Relevant,DISPLAY,Expected record retrieved
+T03,make app screen prototypes,W05,W05,UI Design with Figma,0.2085,Relevant,DISPLAY,Expected record retrieved
+T04,medieval pottery on Mars,None,W01,Python for Data Analysis,0.0000,Unrelated,HIDE,Unrelated query hidden

@@ -1,0 +1,9 @@
+id,title,category,date,description
+W01,Python for Data Analysis,Programming,2027-01-12,"Learn Python basics, pandas dataframes, cleaning spreadsheets, and analysing datasets with practical exercises."
+W02,Building REST APIs with FastAPI,Web Development,2027-01-18,"Create backend services, design HTTP endpoints, validate requests, and connect a Python API to a database."
+W03,Introduction to Neural Networks,Artificial Intelligence,2027-01-22,"Understand machine learning, neural network layers, model training, loss functions, and introductory deep learning."
+W04,Cloud Deployment with Docker,Cloud Computing,2027-02-03,Package applications in containers and deploy reliable services using Docker images and container workflows.
+W05,UI Design with Figma,Design,2027-02-08,"Design accessible app screens, build wireframes, create prototypes, and improve user experience."
+W06,Cybersecurity Essentials,Security,2027-02-14,"Explore password safety, phishing prevention, network threats, and practical security hygiene."
+W07,SQL and Database Fundamentals,Data Engineering,2027-02-20,"Write SQL queries, model relational tables, join datasets, and understand database indexing."
+W08,Git and Collaborative Development,Software Engineering,2027-02-26,"Use version control, branches, pull requests, code reviews, and team collaboration workflows."
